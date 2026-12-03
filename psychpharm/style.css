@@ -16,6 +16,9 @@ figcaption{display:block}
 #effects{margin:12px 0 0;padding-left:20px}
 #effects li+li{margin-top:5px}
 #effects li::marker{color:#a7dbce}
+#antipsychotic-guide{max-width:80ch;margin-block:1.5rem 2rem}
+#antipsychotic-guide ul{padding-left:1.4rem}
+#antipsychotic-guide li{margin-block:.4rem}
 @media(prefers-reduced-motion:no-preference){
   .downstream .signal-level{animation:signal-change .85s ease-in-out both}
   @keyframes signal-change{from{transform:scaleX(var(--initial-scale))}to{transform:scaleX(1)}}

@@ -58,6 +58,9 @@ function show(i, focus = true) {
   clearTimeout(timer);
   current = i;
   const topic = topics[i];
+  byId('antipsychotic-guide').hidden = !topic.profiles;
+  byId('first-generation-drugs').hidden = topic.profiles !== 'first';
+  byId('second-generation-drugs').hidden = topic.profiles !== 'second';
   for (const key of ['action','clinical','risk','group']) byId(key).textContent = topic[key];
   byId('title').textContent = topic.name;
   byId('count').textContent = (i+1) + ' / ' + topics.length;

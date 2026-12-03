@@ -181,6 +181,7 @@ const topics = [
   },
   {
     "name": "First-generation antipsychotics",
+    "profiles": "first",
     "group": "Antipsychotics",
     "drug": "Haloperidol",
     "signal": {"label":"D₂ signaling","outside":false,"rises":false},
@@ -190,12 +191,13 @@ const topics = [
     "kind": "receptor",
     "action": "Haloperidol blocks dopamine D₂ receptors. Reducing mesolimbic dopamine signaling helps relieve hallucinations and delusions. Blocking the same receptor in motor pathways can impair movement.",
     "clinical": "Used for psychotic symptoms in schizophrenia.",
-    "risk": "High-potency agents can cause acute dystonia, akathisia and parkinsonism.",
+    "risk": "High-potency drugs commonly cause movement symptoms. Low-potency drugs more often cause sedation, dizziness on standing, and dry mouth.",
     "source": "Haloperidol prescribing information",
     "url": "https://www.ema.europa.eu/en/documents/referral/haldol-decanoate-article-30-annex-iii_en.pdf"
   },
   {
     "name": "Second-generation antipsychotics",
+    "profiles": "second",
     "group": "Antipsychotics",
     "drug": "Risperidone",
     "signal": {"label":"PLC signaling","outside":false,"rises":false},
@@ -204,8 +206,8 @@ const topics = [
     "target": "5-HT₂A",
     "kind": "receptor",
     "action": "Risperidone blocks serotonin 5-HT₂A and dopamine D₂ receptors. Other second-generation agents differ in their receptor effects.",
-    "clinical": "Used for schizophrenia and acute manic or mixed episodes in bipolar I disorder.",
-    "risk": "D₂ blockade can elevate prolactin and cause galactorrhea. Weight gain and movement symptoms can also occur.",
+    "clinical": "Used for schizophrenia and, depending on the drug, bipolar disorder.",
+    "risk": "Weight gain is especially common with clozapine and olanzapine. Risperidone and paliperidone often raise prolactin.",
     "source": "Risperidone prescribing information",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e117c7e-02fc-4343-92a1-230061dfc5e0"
   }

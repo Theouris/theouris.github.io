@@ -4,7 +4,8 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#172d31"><title>psychpharm</title>
   <link rel="stylesheet" href="style.css">
-  <script defer src="data.js"></script><script defer src="presentation.js"></script>
+  <script defer src="data.js"></script>
+  <script defer src="presentation.js"></script>
 </head>
 <body>
   <header><div class="bar"><h1><svg viewBox="0 0 38 38" aria-hidden="true"><path d="m7 19 9-13 15 6-2 17-14 3Z M7 19l22 10 M16 6l-1 26" fill="none" stroke="currentColor" stroke-width="1.5"/><g fill="currentColor"><circle cx="7" cy="19" r="3"/><circle cx="16" cy="6" r="3"/><circle cx="31" cy="12" r="3"/><circle cx="29" cy="29" r="3"/><circle cx="15" cy="32" r="3"/></g></svg>psychpharm</h1><button id="refs">Sources</button></div></header>
@@ -23,6 +24,49 @@
         </figcaption>
       </figure>
       <div class="facts"><section><h3>Clinical use</h3><p id="clinical"></p></section><section><h3>Adverse effects</h3><p id="risk"></p></section></div>
+      <section id="antipsychotic-guide" hidden aria-label="Antipsychotic study guide">
+        <h3>Drugs and common adverse effects</h3>
+        <ul id="first-generation-drugs" hidden>
+          <li><strong>Haloperidol</strong> (Haldol) — Rigidity, tremor, akathisia, dystonia.</li>
+          <li><strong>Fluphenazine</strong> (Prolixin) — Rigidity, tremor, akathisia, dystonia.</li>
+          <li><strong>Trifluoperazine</strong> (Stelazine) — Akathisia, rigidity, drowsiness, dry mouth.</li>
+          <li><strong>Thiothixene</strong> (Navane) — Akathisia, rigidity, tremor, drowsiness.</li>
+          <li><strong>Perphenazine</strong> (Trilafon) — Akathisia, rigidity, drowsiness, dry mouth.</li>
+          <li><strong>Chlorpromazine</strong> (Thorazine) — Sedation, weight gain, dizziness on standing, dry mouth, constipation.</li>
+          <li><strong>Thioridazine</strong> (Mellaril) — Sedation, dizziness on standing, dry mouth, constipation, blurred vision.</li>
+          <li><strong>Loxapine</strong> (Loxitane, Adasuve) — Drowsiness, akathisia, rigidity. Inhaled loxapine can also cause an unpleasant taste and throat irritation.</li>
+          <li><strong>Pimozide</strong> (Orap) — Drowsiness, rigidity, dry mouth, constipation.</li>
+          <li><strong>Molindone</strong> (Moban) — Drowsiness, akathisia, rigidity, tremor.</li>
+          <li><strong>Prochlorperazine</strong> (Compazine) — Drowsiness, dizziness, akathisia, dystonia.</li>
+          <li><strong>Droperidol</strong> (Inapsine) — Sedation, low blood pressure, restlessness.</li>
+          <li><strong>Mesoridazine</strong> (Serentil, discontinued in the U.S.) — Drowsiness, dry mouth, dizziness on standing.</li>
+        </ul>
+        <ul id="second-generation-drugs" hidden>
+          <li><strong>Clozapine</strong> (Clozaril) — Drowsiness, drooling, constipation, weight gain, rapid heart rate.</li>
+          <li><strong>Olanzapine</strong> (Zyprexa) — Increased appetite, weight gain, drowsiness, dry mouth, constipation.</li>
+          <li><strong>Quetiapine</strong> (Seroquel) — Drowsiness, dizziness on standing, dry mouth, constipation, weight gain.</li>
+          <li><strong>Risperidone</strong> (Risperdal) — Elevated prolactin, rigidity, tremor, drowsiness, weight gain.</li>
+          <li><strong>Paliperidone</strong> (Invega) — Elevated prolactin, rigidity, akathisia, rapid heart rate.</li>
+          <li><strong>Aripiprazole</strong> (Abilify) — Akathisia, insomnia, nausea, constipation.</li>
+          <li><strong>Ziprasidone</strong> (Geodon) — Drowsiness, dizziness, akathisia, nausea.</li>
+          <li><strong>Lurasidone</strong> (Latuda) — Akathisia, rigidity, drowsiness, nausea.</li>
+          <li><strong>Asenapine</strong> (Saphris, Secuado) — Drowsiness, akathisia, mouth numbness with the sublingual tablet, skin irritation with the patch.</li>
+          <li><strong>Iloperidone</strong> (Fanapt) — Dizziness on standing, rapid heart rate, dry mouth, weight gain.</li>
+          <li><strong>Brexpiprazole</strong> (Rexulti) — Weight gain, akathisia, drowsiness.</li>
+          <li><strong>Cariprazine</strong> (Vraylar) — Akathisia, restlessness, rigidity, nausea.</li>
+          <li><strong>Lumateperone</strong> (Caplyta) — Drowsiness, dizziness, dry mouth, nausea.</li>
+          <li><strong>Pimavanserin</strong> (Nuplazid) — Peripheral edema, confusion.</li>
+          <li><strong>Milsaperidone</strong> (Bysanti) — Dizziness, dry mouth, nasal congestion, fatigue, rapid heart rate.</li>
+        </ul>
+        <h3>Recognizing extrapyramidal symptoms (EPS)</h3>
+        <p>Blocking dopamine D₂ receptors in the nigrostriatal pathway can disrupt movement. In a vignette, look for the type of movement and when it began.</p>
+        <ul>
+          <li><strong>Acute dystonia (hours to days).</strong> </li>
+          <li><strong>Akathisia (days to weeks).</strong> </li>
+          <li><strong>Drug-induced parkinsonism (days to weeks, sometimes months).</strong> </li>
+          <li><strong>Tardive dyskinesia (usually months to years).</strong></li>
+        </ul>
+      </section>
       <footer><button id="prev">Previous</button><button id="next">Next mechanism</button></footer>
     </article>
   </main>
