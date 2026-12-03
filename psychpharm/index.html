@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#172d31"><title>psychpharm</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script><script defer src="presentation.js"></script>
+</head>
+<body>
+  <header><div class="bar"><h1><svg viewBox="0 0 38 38" aria-hidden="true"><path d="m7 19 9-13 15 6-2 17-14 3Z M7 19l22 10 M16 6l-1 26" fill="none" stroke="currentColor" stroke-width="1.5"/><g fill="currentColor"><circle cx="7" cy="19" r="3"/><circle cx="16" cy="6" r="3"/><circle cx="31" cy="12" r="3"/><circle cx="29" cy="29" r="3"/><circle cx="15" cy="32" r="3"/></g></svg>psychpharm</h1><button id="refs">Sources</button></div></header>
+  <main>
+    <aside><h2>Presentation index</h2><nav id="index" aria-label="Presentation index"></nav></aside>
+    <article>
+      <div class="meta"><span id="group"></span><span id="count"></span></div>
+      <h2 id="title" tabindex="-1"></h2>
+      <p id="action"></p>
+      <figure>
+        <div class="frame-head"><span>Binding mechanism</span><span class="key"><i></i> Drug</span></div>
+        <div id="drawing"></div>
+        <figcaption>
+          <div class="binding-controls"><button id="bind" aria-controls="effects" aria-expanded="false"><span aria-hidden="true">▷</span> <b>Show binding</b></button><span role="status" id="state"></span></div>
+          <ul id="effects" hidden><li id="cell"></li><li id="patient"></li></ul>
+        </figcaption>
+      </figure>
+      <div class="facts"><section><h3>Clinical use</h3><p id="clinical"></p></section><section><h3>Adverse effects</h3><p id="risk"></p></section></div>
+      <footer><button id="prev">Previous</button><button id="next">Next mechanism</button></footer>
+    </article>
+  </main>
+  <dialog id="sources" aria-labelledby="sources-title"><div class="dialog-head"><h2 id="sources-title">Sources</h2><button id="close">Close</button></div><p>Course notes from Med School Bootcamp, <cite>Psychiatry: Psychiatric Pharmacology</cite>.</p><h3>Prescribing information</h3><ul id="links"></ul><h3>Mechanism studies</h3><ul><li><a href="https://pubmed.ncbi.nlm.nih.gov/8385008/">Lithium inhibition of inositol monophosphatase</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/9314023/">Buspirone activity at serotonin receptors</a></li></ul></dialog>
+  <noscript>Enable JavaScript to view the presentation and binding animations.</noscript>
+</body></html>
